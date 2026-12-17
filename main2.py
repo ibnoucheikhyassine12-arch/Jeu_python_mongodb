@@ -409,7 +409,7 @@ def afficher_leaderboard_joueur(db, player):
 	scores_db = get_score_db(db)
 	scores_db.append(player)
 	scores = get_top_scores(scores_db)
-	afficher_scores(scores)
+	
 
 
 main()
